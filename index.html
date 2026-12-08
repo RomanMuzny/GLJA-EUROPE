@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GLJA EUROPE × GLIANTIS — Decision Integrity Infrastructure</title>
+<meta name="claude:search" content="Trojjazyčný (CZ/IT/EN) web projektu GLJA EUROPE × GLIANTIS: pět technologických oblastí (AI Quorum, Identity Shield, PrivacyLock, CryptoShield, Integrity Audit), pilot P-001, ceník a SafePath. Tmavě modrý a zlatý prémiový design, podobný katalogu FINALE. Náhled ke schválení, nikoli produkční nasazení.">
+<meta name="description" content="Technologie důvěry. Odpovědnost v rozhodování. Decision Integrity Infrastructure — Human Protection & Digital Trust.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%230B1F3A'/%3E%3Ctext x='20' y='26' font-size='18' text-anchor='middle' fill='%23D9B45F' font-family='serif'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#fff;--paper:#EEF2F7;--ink:#0B1F3A;--mut:#53627A;--line:#D5DCE7;--gold:#9C7A2E;--goldl:#D9B45F;--navy:#0B1F3A;--navy2:#142D52;--green:#2E7D4F;--greenbg:#E8F4EC;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08162B;--paper:#0D2040;--ink:#EAF0F8;--mut:#9FB0C8;--line:#243C63;--gold:#D9B45F;--card:#102548;--greenbg:#12301F;--green:#6CCB93}}
+:root[data-theme="dark"]{--bg:#08162B;--paper:#0D2040;--ink:#EAF0F8;--mut:#9FB0C8;--line:#243C63;--gold:#D9B45F;--card:#102548;--greenbg:#12301F;--green:#6CCB93}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--goldl);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);border-bottom:1px solid #ffffff1a}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{color:#fff;font:600 18px Georgia,serif;text-decoration:none}.brand b{color:var(--goldl)}
+.nl{display:none;gap:16px;font-size:13px}.nl a{color:#ffffffb8;text-decoration:none}.nl a:hover{color:#fff}
+@media(min-width:900px){.nl{display:flex}}
+.lang{display:flex;gap:4px}.lang button{background:none;border:1px solid #ffffff40;color:#fff;font:600 12px inherit;padding:6px 9px;border-radius:4px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--goldl);color:var(--navy);border-color:var(--goldl)}
+.hero{background:linear-gradient(180deg,#08162B,var(--navy2));color:#fff;padding:72px 0 64px}
+.eb{font:600 12px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--goldl)}
+.hero h1{font:600 clamp(30px,5vw,52px)/1.12 Georgia,serif;margin:12px 0 14px;max-width:760px}
+.hero p{color:#ffffffc7;max-width:640px;margin:0 0 22px}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;font-weight:600;font-size:14px;text-decoration:none;margin:0 10px 10px 0}
+.b1{background:var(--goldl);color:var(--navy)}.b2{border:1px solid #ffffff59;color:#fff}
+.ring{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.ring span{width:58px;height:58px;border:1.5px solid var(--goldl);border-radius:50%;display:grid;place-items:center;color:var(--goldl);font-weight:700}
+.motto{margin-top:26px;font:italic 15px Georgia,serif;color:var(--goldl)}
+section{padding:68px 0}section.alt{background:var(--paper)}
+h2{font:600 clamp(24px,3.2vw,34px)/1.2 Georgia,serif;margin:8px 0 10px}.sub{color:var(--mut);max-width:680px;margin:0 0 30px}
+.eb2{color:var(--gold)}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px}
+.c h3{margin:0 0 6px;font-size:17px}.c p{margin:0;color:var(--mut);font-size:14.5px}
+.st{display:inline-block;margin-top:12px;font:600 11px ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);padding:3px 8px;border-radius:3px}
+.sp{background:var(--greenbg);border-color:var(--green)}.sp .st{border-color:var(--green);color:var(--green)}
+.note{font-size:13px;color:var(--mut);margin-top:18px;max-width:760px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
+td,th{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.sc{overflow-x:auto}
+.kv{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}.kv div{background:var(--card);border:1px solid var(--line);padding:12px 18px;border-radius:6px}
+.kv b{display:block;font-size:22px}.kv small{color:var(--mut)}
+code{font:14px ui-monospace,monospace;background:var(--paper);padding:2px 6px;border-radius:3px}
+footer{background:var(--navy);color:#ffffffb8;padding:40px 0;font-size:13.5px}footer a{color:var(--goldl)}
+</style>
+</head>
+<body>
+<header><div class="w nav"><a class="brand" href="#top">GLJA EUROPE <b>×</b> GLIANTIS</a>
+<nav class="nl" id="nav" aria-label="Menu"></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="cs">CZ</button><button data-l="it">IT</button><button data-l="en">EN</button></div></div></header>
+<main id="top">
+<div class="hero"><div class="w"><div class="eb" data-t="eb"></div><h1 data-t="h1"></h1><p data-t="lead"></p>
+<a class="btn b1" href="#tech" data-t="c1"></a><a class="btn b2" href="#prod" data-t="c2"></a><a class="btn b2" href="#kontakt" data-t="c3"></a><a class="btn b2" href="#app" data-t="c4"></a>
+<div class="ring" aria-hidden="true"><span>AI</span><span>ID</span><span>DP</span><span>Ω</span><span>IR</span></div>
+<div class="motto" data-t="motto"></div></div></div>
+<section id="tech"><div class="w"><div class="eb eb2" data-t="e_tech"></div><h2 data-t="h_tech"></h2><p class="sub" data-t="s_tech"></p><div class="g" id="mods"></div><p class="note" data-t="n_tech"></p></div></section>
+<section class="alt" id="eko"><div class="w"><div class="eb eb2" data-t="e_eko"></div><h2 data-t="h_eko"></h2><p class="sub" data-t="s_eko"></p><div class="g" id="eco"></div><p class="note" data-t="n_eko"></p></div></section>
+<section id="pilot"><div class="w"><div class="eb eb2">P-001</div><h2>Decision Integrity Pilot P-001</h2><p class="sub" data-t="s_pilot"></p>
+<div class="kv"><div><small data-t="k1"></small><b data-t="v1"></b></div><div><small data-t="k2"></small><b>10–20</b></div><div><small data-t="k3"></small><b>€ 2.490</b></div></div>
+<div class="g" id="weeks"></div><p class="note" data-t="n_pilot"></p></div></section>
+<section class="alt" id="prod"><div class="w"><div class="eb eb2" data-t="e_prod"></div><h2 data-t="h_prod"></h2><p class="sub" data-t="s_prod"></p>
+<div class="sc"><table id="tbl"></table></div><p class="note" data-t="n_prod"></p></div></section>
+<section id="safepath"><div class="w"><div class="g"><div class="c sp"><div class="eb" style="color:var(--green)">SafePath</div><h2 style="margin-top:6px">Il Piccolo Guardiano</h2><p data-t="sp1"></p><span class="st" data-t="sp_st"></span></div>
+<div class="c"><h3>NeuroCare</h3><p data-t="nc"></p><span class="st" data-t="planned"></span></div>
+<div class="c"><h3>Family Shield</h3><p data-t="fs"></p><span class="st" data-t="planned"></span></div></div></div></section>
+<section class="alt" id="meto"><div class="w"><div class="eb eb2" data-t="e_meto"></div><h2>P-03</h2><p class="sub" data-t="s_meto"></p>
+<p><code>Dₜ = Σ(Nᵢ,ₜ · Nᵢ) − Σ(Pᵢ,ₜ · Pᵢ)</code> &nbsp; <code>Δ = D_teor − D_přiznaná</code></p><p class="note" data-t="n_meto"></p></div></section>
+<section id="app"><div class="w"><div class="eb eb2" data-t="e_app"></div><h2 data-t="h_app"></h2><p class="sub" data-t="s_app"></p>
+<h3 data-t="h_doc"></h3><p class="note" data-t="n_doc"></p></div></section>
+<section class="alt" id="kontakt"><div class="w"><div class="eb eb2" data-t="e_k"></div><h2 data-t="h_k"></h2>
+<p>Roman Mužný Kašpar — <span data-t="role"></span><br>IČO: 04007689<br>E-mail: <a href="mailto:roman.muzny@glja.cz">roman.muzny@glja.cz</a><br>PEC: roman.kaspar@pec.it<br><a href="https://www.glja.cz" rel="noopener">www.glja.cz</a> · <a href="https://www.glja.eu" rel="noopener">www.glja.eu</a></p>
+<a class="btn b1" style="color:var(--navy)" href="mailto:roman.muzny@glja.cz?subject=GLIANTIS%20-%2020min" data-t="c3"></a>
+<p class="note" data-t="legal"></p></div></section>
+</main>
+<footer><div class="w"><b style="color:#fff">GLJA EUROPE × GLIANTIS</b> — Decision Integrity Infrastructure · Human Protection &amp; Digital Trust<br><span data-t="ai"></span></div></footer>
+<script>
+const M={cs:{
+nav:["Technologie","Ekosystém","Pilot P-001","Ceník","SafePath","Metodika","Aplikace","Kontakt"],
+eb:"Decision Integrity Infrastructure · Human Protection & Digital Trust",h1:"Technologie důvěry. Odpovědnost v rozhodování.",
+lead:"Evropský technologický projekt zaměřený na integritu rozhodovacích procesů, ochranu digitálních informací a odpovědné využívání umělé inteligence.",
+c1:"Objevte naše technologie",c2:"Produkty a ceny",c3:"Domluvit konzultaci (20 min)",c4:"Přístup k aplikaci",
+motto:"Dvě země, jedno srdce, pro všechny bez rozdílu. — AI navrhuje. Člověk rozhoduje.",
+e_tech:"Portfolio",h_tech:"Pět technologických oblastí",s_tech:"Metodiky, koncepty ve vývoji a pilotní ověřování. Každá oblast nese svůj skutečný stav.",
+n_tech:"Kryptografické ověření dokládá integritu vůči referenčnímu vzoru, nikoli pravdivost obsahu. Shoda více modelů AI není důkazem pravdy. Integrovaný produkční provoz není doložen.",
+e_eko:"Ekosystém",h_eko:"Referenční architektura",s_eko:"Oddělené oblasti, společné jádro a lidská odpovědnost.",
+n_eko:"Cílová architektura, nikoli potvrzení produkčního provozu. Regionální členění GLJA WORLD neznamená právní kompatibilitu ani zastoupení v daném státě. GLIANTIS není soud, policejní orgán, zdravotnické zařízení ani autonomní rozhodovací autorita.",
+s_pilot:"Přezkum vybraného procesu: porovnávání AI, procedurální analýza a integrita dokumentů.",k1:"Doba trvání",v1:"30 dnů",k2:"Testovací případy",k3:"Orientační cena",
+n_pilot:"Výstup: zpráva ve třech částech — doložená zjištění; nesrovnalosti, omezení a otevřené otázky; doporučení podléhající lidskému posouzení. Pilot není certifikací ani garancí následného nasazení. Nezávazná úvodní konzultace: 20 minut.",
+e_prod:"Obchodní nabídka",h_prod:"Služby přezkumu",s_prod:"Orientační a nezávazné ceny; podmínky a daňový režim budou potvrzeny.",
+n_prod:"Činnosti nepředstavují certifikaci, statutární audit ani vyhrazené právní poradenství. Zakázky podléhají předběžnému ověření a písemné dohodě. Online objednávka ani platba zatím není k dispozici.",
+sp1:"Malý Mraveneček je zpět. Vzdělávání v digitální bezpečnosti, rozpoznávání podvodných zpráv a spolupráce dětí, rodičů a pedagogů — transparentně, dobrovolně a bez sledování osob.",sp_st:"Samostatná iniciativa",planned:"Ve vývoji",
+nc:"Podpora dokumentačních a organizačních procesů ve zdravotnictví. Není diagnostickým nástrojem.",fs:"Dobrovolná podpora rodin: digitální bezpečnost, soukromí a respekt k samostatnosti členů.",
+e_meto:"Výzkum a metodika",s_meto:"Metodika P-03 je součástí metodického základu projektu. Zobrazené vztahy vycházejí z původní dokumentace.",n_meto:"Veřejná prezentace neobsahuje osobní údaje ani neveřejné spisy. Význam proměnných a právní důsledky modelu jsou předmětem původní dokumentace.",
+e_app:"Aplikace a dokumenty",h_app:"Přístup do pilotního prostředí na základě individuální dohody.",s_app:"Veřejně dostupná aplikace ani instalační soubor zatím nejsou ověřeny, proto web žádný falešný přihlašovací formulář nenabízí.",
+h_doc:"Dokumenty ke stažení",n_doc:"Katalog CZ a IT 2026–2027 je připraven; odkazy na stažení se doplní po schválení publikace a kontrole obsahu.",
+e_k:"Kontakt",h_k:"Domluvme se",role:"zakladatel projektu, OSVČ",
+legal:"GLJA EUROPE a GLIANTIS jsou projektová označení individuální podnikatelské činnosti zakladatele. GLIANTIS ITALIA je připravovaná struktura. Katalog je informativní a nepředstavuje závaznou nabídku.",
+ai:"Iniciativa usiluje o podporu zásad AI Act (EU 2024/1689); nedokládá ověřený soulad.",
+mods:[["AI Quorum","Porovnávání výsledků více modelů AI, rozpory, zdroje a předání k lidskému posouzení.","Koncept / simulace"],["Identity Shield","Návrh správy identity, rolí a schvalování. Rozlišuje ověření, autentizaci, autorizaci a podpis.","Koncept ve vývoji"],["PrivacyLock","Minimalizace údajů, oddělení dat, řízení přístupu a omezení účelu.","Koncept ve vývoji"],["CryptoShield / Evidence Ω-512","Kryptografické otisky verzí dokumentů a auditní stopa. Ω-512 je produktové označení, ne standard.","Nutné pilotní ověření"],["Integrity Audit","Chronologie, porovnání dokumentů, procedurální konzistence a matice zjištění.","Vypracovaná metodika"]],
+eco:[["GLJA EUROPE","Evropská metodika a institucionální přezkum."],["GLJA WORLD","Mezinárodní kontext a rozlišení jurisdikcí."],["GLIANTIS CORE","Společné technologické jádro pěti oblastí."],["GLIANTIS CONTROL","Neveřejné technické prostředí pro kontroly a schvalování; mimo veřejný web."],["SafePath","Samostatná sociální a vzdělávací větev."]],
+wk:[["Týden 1 · Příprava","Rozsah, syntetická či anonymizovaná data, podmínky, kritéria."],["Týden 2 · Realizace","Testování dostupných funkcí a záznam zjištění."],["Týden 3 · Validace","Lidský přezkum a ověření nesrovnalostí."],["Týden 4 · Vyhodnocení","Závěrečná zpráva a případný další návrh."]],
+pr:[["START","Do 10 stran","€ 149"],["STANDARD","Do 40 stran","€ 449"],["PROFESSIONAL","Do 100 stran","€ 1.190"],["INSTITUTIONAL","Pilot na míru","od € 2.490"]]},
+it:{
+nav:["Tecnologia","Ecosistema","Pilota P-001","Prezzi","SafePath","Metodologia","Applicazione","Contatti"],
+eb:"Decision Integrity Infrastructure · Human Protection & Digital Trust",h1:"Tecnologia della fiducia. Responsabilità nelle decisioni.",
+lead:"Un progetto tecnologico europeo dedicato all’integrità dei processi decisionali, alla tutela delle informazioni digitali e all’uso responsabile dell’intelligenza artificiale.",
+c1:"Scopri le tecnologie",c2:"Prodotti e prezzi",c3:"Richiedi un incontro (20 min)",c4:"Accesso all’applicazione",
+motto:"Due Paesi, un cuore, per tutti senza distinzione. — L’intelligenza artificiale propone. L’essere umano decide.",
+e_tech:"Portafoglio",h_tech:"Cinque aree tecnologiche",s_tech:"Metodologie, concetti in sviluppo e verifiche pilota. Ogni area riporta il suo stato reale.",
+n_tech:"La verifica crittografica dimostra l’integrità rispetto a un riferimento, non la veridicità del contenuto. La concordanza tra più modelli di IA non è prova di verità. Il funzionamento integrato in produzione non è documentato.",
+e_eko:"Ecosistema",h_eko:"Architettura di riferimento",s_eko:"Ambiti distinti, nucleo comune e responsabilità umana.",
+n_eko:"Architettura obiettivo, non attestazione di operatività in produzione. La suddivisione regionale di GLJA WORLD non implica compatibilità giuridica né rappresentanza nello Stato indicato. GLIANTIS non è un tribunale, un organo di polizia, una struttura sanitaria né un’autorità decisionale autonoma.",
+s_pilot:"Revisione di un processo selezionato: confronto IA, analisi procedurale e integrità documentale.",k1:"Durata",v1:"30 giorni",k2:"Casi di prova",k3:"Prezzo indicativo",
+n_pilot:"Risultato: relazione in tre parti — riscontri documentati; incongruenze, limiti e questioni aperte; raccomandazioni soggette a valutazione umana. Il pilota non è una certificazione né garantisce un’adozione successiva. Primo incontro non vincolante: 20 minuti.",
+e_prod:"Offerta commerciale",h_prod:"Servizi di revisione",s_prod:"Prezzi indicativi e non vincolanti; condizioni e trattamento fiscale da confermare.",
+n_prod:"Le attività non costituiscono certificazione, revisione legale dei conti né consulenza legale riservata. Gli incarichi sono soggetti a verifica preliminare e accordo scritto. Ordine e pagamento online non sono ancora disponibili.",
+sp1:"Il Piccolo Guardiano è tornato. Educazione alla sicurezza digitale, riconoscimento dei messaggi fraudolenti e collaborazione tra bambini, genitori e docenti — in modo trasparente, volontario e senza sorveglianza.",sp_st:"Iniziativa distinta",planned:"In sviluppo",
+nc:"Supporto ai processi documentali e organizzativi in ambito sanitario. Non è uno strumento diagnostico.",fs:"Supporto volontario alle famiglie: sicurezza digitale, privacy e rispetto dell’autonomia dei componenti.",
+e_meto:"Ricerca e metodologia",s_meto:"La metodologia P-03 è parte della base metodologica del progetto. Le relazioni mostrate derivano dalla documentazione originale.",n_meto:"La presentazione pubblica non contiene dati personali né fascicoli riservati. Il significato delle variabili e le conseguenze giuridiche del modello restano nella documentazione originale.",
+e_app:"Applicazione e documenti",h_app:"Accesso all’ambiente pilota previo accordo individuale.",s_app:"Un’applicazione pubblica o un file di installazione non sono ancora verificati: per questo il sito non offre alcun falso modulo di accesso.",
+h_doc:"Documenti da scaricare",n_doc:"Il Catalogo FINALE 2026–2027 (IT/CZ) è pronto; i link verranno aggiunti dopo l’approvazione della pubblicazione e il controllo dei contenuti.",
+e_k:"Contatti",h_k:"Parliamone",role:"fondatore del progetto, imprenditore individuale (OSVČ)",
+legal:"GLJA EUROPE e GLIANTIS sono denominazioni progettuali dell’attività individuale del fondatore. GLIANTIS ITALIA è una struttura in preparazione. Il catalogo è illustrativo e non costituisce offerta vincolante.",
+ai:"L’iniziativa mira a sostenere i principi dell’AI Act (UE 2024/1689); non attesta una conformità verificata.",
+mods:[["AI Quorum","Confronto dei risultati di più modelli di IA, incongruenze, fonti e passaggio alla verifica umana.","Concetto / simulazione"],["Identity Shield","Gestione proposta di identità, ruoli e approvazioni. Distingue verifica, autenticazione, autorizzazione e firma.","Concetto in sviluppo"],["PrivacyLock","Minimizzazione dei dati, separazione, controllo degli accessi e limitazione della finalità.","Concetto in sviluppo"],["CryptoShield / Evidence Ω-512","Impronte crittografiche delle versioni documentali e traccia di audit. Ω-512 è una denominazione di prodotto, non uno standard.","Verifica pilota necessaria"],["Integrity Audit","Cronologia, confronto documentale, coerenza procedurale e matrice delle risultanze.","Metodologia elaborata"]],
+eco:[["GLJA EUROPE","Metodologia europea e revisione istituzionale."],["GLJA WORLD","Contesto internazionale e distinzione delle giurisdizioni."],["GLIANTIS CORE","Nucleo tecnologico comune delle cinque aree."],["GLIANTIS CONTROL","Ambiente tecnico non pubblico per controlli e approvazioni; fuori dal sito pubblico."],["SafePath","Ramo sociale ed educativo distinto."]],
+wk:[["Settimana 1 · Preparazione","Perimetro, dati sintetici o anonimizzati, condizioni, criteri."],["Settimana 2 · Esecuzione","Test delle funzioni disponibili e registrazione delle risultanze."],["Settimana 3 · Validazione","Revisione umana e verifica delle incongruenze."],["Settimana 4 · Valutazione","Relazione conclusiva ed eventuale proposta successiva."]],
+pr:[["START","Fino a 10 pagine","€ 149"],["STANDARD","Fino a 40 pagine","€ 449"],["PROFESSIONAL","Fino a 100 pagine","€ 1.190"],["INSTITUTIONAL","Pilota su misura","da € 2.490"]]},
+en:{
+nav:["Technology","Ecosystem","Pilot P-001","Pricing","SafePath","Methodology","Application","Contact"],
+eb:"Decision Integrity Infrastructure · Human Protection & Digital Trust",h1:"Technology of trust. Accountability in decisions.",
+lead:"A European technology project focused on the integrity of decision-making processes, the protection of digital information and the responsible use of artificial intelligence.",
+c1:"Explore our technology",c2:"Products & pricing",c3:"Book a consultation (20 min)",c4:"Application access",
+motto:"Two countries, one heart, for everyone without distinction. — AI proposes. Humans decide.",
+e_tech:"Portfolio",h_tech:"Five technology areas",s_tech:"Methodologies, concepts in development and pilot validation. Each area shows its real status.",
+n_tech:"Cryptographic verification shows integrity against a reference, not the truthfulness of content. Agreement among several AI models is not proof of truth. Integrated production operation is not documented.",
+e_eko:"Ecosystem",h_eko:"Reference architecture",s_eko:"Separate areas, a shared core and human responsibility.",
+n_eko:"Target architecture, not confirmation of production operation. GLJA WORLD’s regional structure implies neither legal compatibility nor representation in a given country. GLIANTIS is not a court, a police body, a medical facility or an autonomous decision-making authority.",
+s_pilot:"Review of a selected process: AI comparison, procedural analysis and document integrity.",k1:"Duration",v1:"30 days",k2:"Test cases",k3:"Indicative price",
+n_pilot:"Output: a three-part report — documented findings; inconsistencies, limitations and open questions; recommendations subject to human review. The pilot is neither a certification nor a guarantee of later deployment. Non-binding first meeting: 20 minutes.",
+e_prod:"Commercial offer",h_prod:"Review services",s_prod:"Indicative, non-binding prices; terms and tax treatment to be confirmed.",
+n_prod:"Activities are not certification, statutory audit or reserved legal advice. Engagements require prior verification and a written agreement. Online ordering and payment are not yet available.",
+sp1:"Il Piccolo Guardiano is back. Digital-safety education, spotting fraudulent messages and cooperation between children, parents and teachers — transparent, voluntary and without tracking anyone.",sp_st:"Separate initiative",planned:"In development",
+nc:"Support for documentation and organisational processes in healthcare. Not a diagnostic tool.",fs:"Voluntary family support: digital safety, privacy and respect for each member’s autonomy.",
+e_meto:"Research & methodology",s_meto:"The P-03 methodology is part of the project’s methodological foundation. The relations shown come from the original documentation.",n_meto:"The public presentation contains no personal data or non-public case files. The meaning of the variables and the legal consequences of the model remain in the original documentation.",
+e_app:"Application & documents",h_app:"Access to the pilot environment by individual agreement.",s_app:"A public application or installer is not yet verified, so this site offers no fake login form.",
+h_doc:"Downloads",n_doc:"The 2026–2027 catalogue (CZ/IT) is ready; download links will be added after publication is approved and the content is checked.",
+e_k:"Contact",h_k:"Let’s talk",role:"project founder, sole trader (OSVČ)",
+legal:"GLJA EUROPE and GLIANTIS are project names of the founder’s individual business activity. GLIANTIS ITALIA is a structure in preparation. The catalogue is informational and not a binding offer.",
+ai:"The initiative aims to support the principles of the AI Act (EU 2024/1689); it does not attest verified compliance.",
+mods:[["AI Quorum","Comparing results from several AI models, inconsistencies, sources and hand-off to human review.","Concept / simulation"],["Identity Shield","Proposed identity, role and approval management. Separates verification, authentication, authorisation and signing.","Concept in development"],["PrivacyLock","Data minimisation, separation, access control and purpose limitation.","Concept in development"],["CryptoShield / Evidence Ω-512","Cryptographic fingerprints of document versions and an audit trail. Ω-512 is a product name, not a standard.","Pilot validation required"],["Integrity Audit","Chronology, document comparison, procedural consistency and a findings matrix.","Methodology developed"]],
+eco:[["GLJA EUROPE","European methodology and institutional review."],["GLJA WORLD","International context and distinction of jurisdictions."],["GLIANTIS CORE","Shared technology core of the five areas."],["GLIANTIS CONTROL","Non-public technical environment for controls and approvals; outside the public site."],["SafePath","Separate social and educational branch."]],
+wk:[["Week 1 · Preparation","Scope, synthetic or anonymised data, terms, criteria."],["Week 2 · Execution","Testing available functions and recording findings."],["Week 3 · Validation","Human review and verification of inconsistencies."],["Week 4 · Evaluation","Final report and possible next proposal."]],
+pr:[["START","Up to 10 pages","€ 149"],["STANDARD","Up to 40 pages","€ 449"],["PROFESSIONAL","Up to 100 pages","€ 1,190"],["INSTITUTIONAL","Tailored pilot","from € 2,490"]]}};
+const $=s=>document.querySelector(s);
+function set(l){const t=M[l];document.documentElement.lang=l;
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+const ids=["tech","eko","pilot","prod","safepath","meto","app","kontakt"];
+$("#nav").innerHTML=t.nav.map((n,i)=>`<a href="#${ids[i]}">${n}</a>`).join("");
+$("#mods").innerHTML=t.mods.map(m=>`<div class="c"><h3>${m[0]}</h3><p>${m[1]}</p><span class="st">${m[2]}</span></div>`).join("");
+$("#eco").innerHTML=t.eco.map(m=>`<div class="c${m[0]=="SafePath"?" sp":""}"><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join("");
+$("#weeks").innerHTML=t.wk.map(m=>`<div class="c"><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join("");
+$("#tbl").innerHTML=t.pr.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==l));
+try{localStorage.setItem("l",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>set(b.dataset.l));
+let L=(navigator.language||"cs").slice(0,2);try{L=localStorage.getItem("l")||L}catch(e){}
+set(M[L]?L:"cs");
+</script>
+</body>
+</html>
